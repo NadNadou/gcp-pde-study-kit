@@ -6,21 +6,23 @@ The study sheets and podcast scripts I used to prepare the Google Cloud Professi
 
 ## What's inside
 
-- **Study sheets (PDF)** : one per topic, each ending with « 3 pièges à retenir » (3 traps to remember).
-- **Podcast scripts (`.md`)** : a dialogue between a beginner and an expert, written to be turned into audio with NotebookLM.
+Ten modules, M01 to M10, one per topic of the exam. Each module has :
 
-The materials are in French.
+- **a study sheet (PDF)**, ending with 3 traps to remember ;
+- **a podcast script (`.md`)** : a dialogue between a beginner and an expert, written to be turned into audio with NotebookLM.
+
+The materials are in English.
 
 ## How to use it with NotebookLM
 
 1. Create a new notebook in NotebookLM.
 2. Add the PDF sheets and the `.md` scripts of one topic as sources.
 3. Open Audio Overview and generate the podcast.
-4. Set the output language at every generation : French, or English if you prefer to listen in English.
+4. Set the output language at every generation : English, or another language if you prefer.
 
 ## Suggested order
 
-Follow the folders in their numeric order : each one is a topic of the exam guide.
+Follow the modules in their numeric order, from M01 to M10.
 
 ## Last update
 
